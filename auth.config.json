@@ -1,0 +1,10 @@
+{
+  "realm": "previsit",
+  "client": {
+    "clientId": "auth-service",
+    "publicClient": false,
+    "redirectUris": ["http://localhost:4001/*"],
+    "webOrigins": ["*"]
+  },
+  "roles": ["patient", "doctor", "admin"]
+}
